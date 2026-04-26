@@ -1,0 +1,17 @@
+# Node & Next.js
+node_modules/
+.next/
+out/
+.env.local
+.DS_Store
+
+# Python & Backend
+venv/
+__pycache__/
+*.pyc
+.env
+backend/.env
+
+# Sensitive Firebase Credentials !!! High Priority !!!
+firebase-credentials.json
+backend/firebase-credentials.json
